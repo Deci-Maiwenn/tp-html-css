@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- les infos qui ne s'affichent pas sur ma page -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ma première page web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- la partie visible de ma page -->
+
+<body>
+    <!-- l'en-tête de ma page -->
+    <header>
+        <!-- les liens de navigations entre mes pages -->
+        <nav class="menu">
+            <a href="index.html">Accueil</a>
+            <a href="#competences">Compétences</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Mon seul titre principal -->
+        <h1>Bienvenue sur ma première page web !</h1>
+    </header>
+
+    <!-- le corps de ma page -->
+    <main>
+
+        <h2>À propos</h2>
+
+        <!-- Mon premier paragraphe de présentation -->
+        <p class="intro">Je m'appelle <span>Maïwenn</span>, j'ai 28 ans et je suis actuellement étudiante en <strong>BTS SIO</strong>,
+            spécialité <strong>SLAM</strong>, à Lyon. Après plusieurs années dans le domaine de la <strong>petite
+                enfance</strong>, j'ai
+            choisi de me reconvertir dans l'informatique pour relever de nouveaux défis et construire un
+            avenir professionnel qui me correspond davantage.
+        </p>
+
+        <!-- Mon deuxième paragraphe de présentation -->
+        <p> De nature <em>curieuse, créative et persévérante</em>, j'aime apprendre de nouvelles choses, comprendre
+            et expérimenter. Je suis une personne investie et attentive aux détails, qui apprécie de se
+            lancer dans de nouveaux projets et de se dépasser pour atteindre ses objectifs.
+        </p>
+
+        <h2>Mes passions</h2>
+
+        <!-- intégration d'images -->        
+        <img src="images/photo-passion.jpg" alt="bureau avec un tricot, un carnet de dessin et un clavier" width="350"
+            height="200">
+
+        <div class="grille">
+            <div class="carte">
+                <h3>Le tricot</h3>
+                <p>Créer de mes propres mains.</p>
+            </div>
+
+            <div class="carte">
+                <h3>L'informatique</h3>
+                <p>Apprendre et développer de nouveaux projets</p>
+            </div>
+
+            <div class="carte">
+                <h3>Le sport</h3>
+                <p>Découvrir plusieurs sports différents</p>
+            </div>
+        </div>
+
+        <h2 id="competences">Les compétences que je vise</h2>
+
+        <!-- un exemple de liste non ordonnée -->
+        <ul class="grille competences">
+            <li>Développement web</li>
+            <li>Logique algorithmique et résolution de problèmes</li>
+            <li>Gestion de projets informatiques</li>
+        </ul>
+
+        <h2>Ma journée type</h2>
+
+        <!-- un exemple de liste ordonnée -->
+        <ol>
+            <li>Suivre mes cours et développer mes compétences en informatique</li>
+            <li>Avancer sur mes projets personnels et scolaires</li>
+            <li>Me détendre en pratiquant du sport ou du tricot</li>
+        </ol>
+
+        <!-- un exemple de tableau -->
+        <table>
+            <caption>Logiciels utilisés en BTS SIO</caption>
+            <thead>
+                <tr>
+                    <th>Logiciels</th>
+                    <th>Usage</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Visual Studio Code</td>
+                    <td>Ecriture et modification de code informatique</td>
+                </tr>
+                <tr>
+                    <td>GitHub</td>
+                    <td>Hébergement et gestion de mes projets informatiques</td>
+                </tr>
+                <tr>
+                    <td>GLPI</td>
+                    <td>Gestion de parc informatique et des incidents</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+    <!-- le pied de page -->
+    <footer>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://fr.pinterest.com/" target="_blank" rel="noopener noreferrer">Ma source principale
+                d'inspiration</a>
+        </nav>
+    </footer>
+</body>
+
+</html>

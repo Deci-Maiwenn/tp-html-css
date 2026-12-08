@@ -1,0 +1,209 @@
+/* Le modèle de boîte */
+* {
+    box-sizing: border-box;
+}
+
+/* Apparence générale de ma page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F0E8;
+    color: #49352B;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Mon titre principal */
+h1 {
+    color: #A0523C;
+    font-size: 2rem;
+    text-align: center;
+}
+
+/* Mes titres secondaires */
+h2 {
+    color: #A0523C;
+    font-size: 1.5rem;
+    margin-top: 30px;
+}
+
+/* Mes titres de troisième niveau */
+h3 {
+    font-size: 1.2rem;
+}
+
+/* L'en-tête de ma page */
+header {
+    background-color: #DCC9B6;
+    padding: 25px;
+}
+
+/* Mon menu de navigation */
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Mes liens de navigation */
+nav a {
+    color: #49352B;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+/* Le corps principal de ma page */
+main {
+    background-color: white;
+    max-width: 1000px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Mon paragraphe d'introduction */
+.intro {
+    background-color: #F5F0E8;
+    padding: 15px;
+    border-left: 4px solid #A0523C;
+    border-radius: 4px;
+}
+
+/* Mise en valeur de mon prénom */
+span {
+    color: #A0523C;
+    font-weight: bold;
+}
+
+/* Mon image de présentation */
+main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Effet au survol de mes liens */
+nav a:hover {
+    color: white;
+    background-color: #A0523C;
+    border-radius: 5px;
+}
+
+/* Premier élément de ma liste ordonnée */
+ol li:first-child {
+    font-weight: bold;
+}
+
+/* Transition douce au survol */
+nav a {
+    transition: color 0.2s, background-color 0.2s;
+}
+
+/* Ma grille de trois colonnes */
+.grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* Apparence de mes cartes */
+.carte {
+    background-color: #F5F0E8;
+    padding: 20px;
+    border: 1px solid #DCC9B6;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Présentation de mes compétences */
+.competences {
+    padding: 0;
+    list-style-position: inside;
+}
+
+.competences li {
+    background-color: #F5F0E8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Mon tableau de logiciels */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+/* Le titre de mon tableau */
+caption {
+    color: #A0523C;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Les cellules de mon tableau */
+th, td {
+    border: 1px solid #DCC9B6;
+    padding: 12px;
+    text-align: left;
+}
+
+/* L'en-tête de mon tableau */
+th {
+    background-color: #A0523C;
+    color: white;
+}
+
+/* Alternance des couleurs des lignes */
+tbody tr:nth-child(even) {
+    background-color: #F5F0E8;
+}
+
+/* Le pied de ma page */
+footer {
+    background-color: #DCC9B6;
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 20px;
+}
+
+/* Navigation du pied de page */
+footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Adaptation de ma page aux petits écrans */
+@media (max-width: 600px) {
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .grille {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 95%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 0.85rem;
+        overflow-wrap: anywhere;
+    }
+}
